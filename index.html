@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>বউয়ের জন্য সারপ্রাইজ 💖</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atma:wght@600&family=Hind+Siliguri:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="bg"></div>
+    <div id="bar"><i></i></div>
+    <button id="snd" aria-label="sound">🔊</button>
+    <main>
+      <section class="page on">
+        <div class="big bounce">🎁</div>
+        <h1>এই যে, আমার বউ! 👀</h1>
+        <p>
+          নাজমুন নাহার গ্রন্থি, তোমার ডুডু (জামাই সিয়াম) তোমার জন্য একটা ছোট্ট
+          সারপ্রাইজ বানিয়েছে… 🤫
+        </p>
+        <button class="btn" data-go>সারপ্রাইজ খুলো ✨</button>
+      </section>
+
+      <section class="page">
+        <div class="big">🧐</div>
+        <h2>একটা জরুরি প্রশ্ন!</h2>
+        <p>তুমি কি আরমান উদ্দিন সিয়ামের একমাত্র বউ? 💍</p>
+        <button class="btn" id="yes">হ্যাঁ 💖</button>
+        <button class="btn no" id="no">না 😏</button>
+        <p id="hint"></p>
+      </section>
+
+      <section class="page">
+        <h2>কেন তুমি আমার বউ? 🥰</h2>
+        <p>কার্ডগুলোতে ট্যাপ করো 👇</p>
+        <div class="grid" id="reasons"></div>
+        <button class="btn" data-go hidden>পরের সারপ্রাইজ ➡️</button>
+      </section>
+
+      <section class="page">
+        <h2>হার্ট ধরো গেম! 🎯</h2>
+        <p>১০টা হার্ট ধরো — ধরা হয়েছে: <b id="sc">০</b>/১০</p>
+        <div id="arena"></div>
+        <button class="btn" data-go hidden>দারুণ! পরেরটা ➡️</button>
+      </section>
+
+      <section class="page">
+        <h2>ভালোবাসা মাপার যন্ত্র 📏</h2>
+        <p>দেখি জামাইকে কতটা ভালোবাসো? 😏</p>
+        <div id="mt">০%</div>
+        <div class="meter"><i id="mf"></i></div>
+        <p id="mm">&nbsp;</p>
+        <button class="btn" id="mb">মাপো 💘</button>
+        <button class="btn" data-go hidden>পরেরটা ➡️</button>
+      </section>
+
+      <section class="page">
+        <div class="big">🧠</div>
+        <h2>জামাইকে কতটা চেনো?</h2>
+        <p id="qq"></p>
+        <div id="qo"></div>
+        <p id="qf"></p>
+        <button class="btn" data-go hidden>পরেরটা ➡️</button>
+      </section>
+
+      <section class="page">
+        <div class="big bounce">🤗</div>
+        <h2>৫ জুলাই, ২০২৬ 💋</h2>
+        <p>
+          যেদিন প্রথম তোমাকে জড়িয়ে ধরেছিলাম আর প্রথম চুমু খেয়েছিলাম — সেদিন
+          থেকে পার হয়েছে:
+        </p>
+        <div id="cd"></div>
+        <p>এই প্রতিটা সেকেন্ড আমার কাছে দামি, কারণ তুমি ছিলে 💖</p>
+        <button class="btn" data-go>পরেরটা ➡️</button>
+      </section>
+
+      <section class="page">
+        <h2>আমাদের স্বপ্নের সংসার 🏡</h2>
+        <p>দুটো নাম আগেই ঠিক করে রেখেছি, ট্যাপ করে দেখো 👶</p>
+        <div class="grid" id="kids"></div>
+        <button class="btn" data-go hidden>তারপর… ➡️</button>
+      </section>
+
+      <section class="page">
+        <h2>আমাদের ইচ্ছেতালিকা 📝</h2>
+        <p>এগুলো এখনো বাকি — তুমি টিক দিলেই জামাইয়ের প্রমিজ! 🤝</p>
+        <div id="wish"></div>
+        <button class="btn" data-go hidden>পরেরটা ➡️</button>
+      </section>
+
+      <section class="page">
+        <h2>একটা ছোট্ট চিঠি 💌</h2>
+        <div id="lt"></div>
+        <div id="vwrap" hidden>
+          <button class="btn" id="vb">🎤 জামাইয়ের গলা শোনো</button>
+          <p id="vm"></p>
+        </div>
+        <audio id="voice" preload="none">
+          <source src="voice.mp3" />
+          <source src="voice.m4a" />
+          <source src="voice.ogg" />
+        </audio>
+        <button class="btn" data-go hidden>শেষ উপহার 🎁</button>
+      </section>
+
+      <section class="page">
+        <div class="big bounce">💝</div>
+        <h2>শেষ উপহার: প্রেমের কুপন 🎟️</h2>
+        <p>সবগুলো কুপন খুলো — সব তোমার, মেয়াদ নেই! 😘</p>
+        <div class="grid" id="coupons"></div>
+        <button class="btn" id="hug">জামাইকে একটা হাগ দাও 🤗</button>
+        <button class="btn no" onclick="location.reload()">আবার দেখো 🔁</button>
+        <p>
+          <b>ভালোবাসি, বউ ❤️</b><br />— তোমার ডুডু (জামাই), আরমান উদ্দিন সিয়াম
+          😘
+        </p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
